@@ -1,0 +1,3 @@
+Welcome to the nosreme wiki!
+
+Soon there will be more....
